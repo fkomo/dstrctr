@@ -8,6 +8,8 @@ A first-person destruction sandbox in Godot 4. A ten-storey apartment tower stan
 |---|---|
 | ![Rockets](docs/rockets.jpg) | ![Collapse](docs/collapse.jpg) |
 
+![Rubble](docs/rubble.jpg)
+
 ## What it does
 
 - **Runtime Voronoi fracture.** Every object is a rigid body made of convex pieces. A hit splits the struck piece into Voronoi cells around the impact: cells inside the damage radius fly off as debris, and the rest stay, so you get craters and holes rather than clean splits. A wall cut in two falls apart into two bodies.
